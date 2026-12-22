@@ -87,11 +87,20 @@ Includes:
 
 ---
 
+## Clustering Methods
+- Hierarchical Clustering (Ward method)
+- K-Means Clustering
+- Principal Component Analysis (PCA)
+- Gaussian Mixture Model (GMM) with 4 components
+
+The final customer segmentation was generated using GMM on PCA-transformed features and exported to CSV for further analysis in Power BI.
+
 ## 📊 Results
 
 * Customers segmented into groups
 * Segment profiles created
 * Distribution analysis performed
+* Final segmentation: 3,834 customers; GMM segment sizes: 1,979, 902, 548 and 405.
 
 ---
 
@@ -112,7 +121,7 @@ Includes:
 ## 👩‍💻 Author
 
 **Hajar Boutayeb**
-Master’s Student in Data Science & Big Data
+Junior Data Scientist / AI Engineer — Master's in Data Science & Big Data (FSBM, Casablanca)
 
 ---
 
