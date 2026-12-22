@@ -121,7 +121,7 @@ The final customer segmentation was generated using GMM on PCA-transformed featu
 ## 👩‍💻 Author
 
 **Hajar Boutayeb**
-Data Scientist / AI Engineer — Master Data Science & Big Data (FSBM, Casablanca)
+Data Scientist / Data Analyst — Master Data Science & Big Data (FSBM, Casablanca)
 
 ---
 
